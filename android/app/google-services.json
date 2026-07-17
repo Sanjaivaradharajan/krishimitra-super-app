@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "727228931830",
+    "project_id": "krishimitra-53e03",
+    "storage_bucket": "krishimitra-53e03.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:727228931830:android:6bdbedffe07414937d56d7",
+        "android_client_info": {
+          "package_name": "com.example.krishimitra"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXeakqxJ-zAiqBASJS9c4jk_y9GXdYte4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:727228931830:android:080b35e2746ee1ea7d56d7",
+        "android_client_info": {
+          "package_name": "com.krishimitra.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXeakqxJ-zAiqBASJS9c4jk_y9GXdYte4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:727228931830:android:9af7a0c619ed00d07d56d7",
+        "android_client_info": {
+          "package_name": "com.yourcompany.krishimitra"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXeakqxJ-zAiqBASJS9c4jk_y9GXdYte4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
